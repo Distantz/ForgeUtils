@@ -58,6 +58,10 @@ function _ForgeUtilsLuaDatabase.Init()
     api.ui2.MapResources("ForgeUtilsUIHooks")
 end
 
+function _ForgeUtilsLuaDatabase.Shutdown()
+    api.ui2.UnmapResources("ForgeUtilsUIHooks")
+end
+
 function _ForgeUtilsLuaDatabase.RunCheckLocalModification(originalMethod, self)
     if _ForgeUtilsLuaDatabase.hasShownPopup then
         originalMethod(self)
@@ -103,7 +107,13 @@ end
 function _ForgeUtilsLuaDatabase.AddLuaPrefabs(_fnAdd)
     local PrefabUtility = require("forgeutils.prefabutility")
 
-    PrefabUtility.AddAugmentedPrefab("CC_Mod_Wheel_Base", _fnAdd)
+    PrefabUtility.AddAugmentedPrefabs(
+        {
+            "CC_Mod_Wheel_Base",
+            "CC_Mod_Wheel_NoFlexi_Base"
+        },
+        _fnAdd
+    )
 end
 
 return _ForgeUtilsLuaDatabase

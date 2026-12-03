@@ -202,6 +202,8 @@ function TrainLibrary.GetMusicPositionChildPrefab(audioDopplerType)
 end
 
 ---Returns a wheel prefab, with needed fields.
+---Note, this does not support custom wheels. You will need to inherit from
+---either `CC_Mod_Wheel_Base` or `CC_Mod_Wheel_NoFlexi_base` if you need this.
 ---@param attachToBoneName string The bone on the outer wheel assembly to attach to.
 ---@param wheelModelName string The name of the Wheel model to use.
 ---@param wheelRadius number|nil The radius of the wheel to use.
