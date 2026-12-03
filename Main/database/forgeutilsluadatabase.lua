@@ -103,7 +103,13 @@ end
 function _ForgeUtilsLuaDatabase.AddLuaPrefabs(_fnAdd)
     local PrefabUtility = require("forgeutils.prefabutility")
 
-    PrefabUtility.AddAugmentedPrefab("CC_Mod_Wheel_Base", _fnAdd)
+    PrefabUtility.AddAugmentedPrefabs(
+        {
+            "CC_Mod_Wheel_Base",
+            "CC_Mod_Wheel_NoFlexi_Base"
+        },
+        _fnAdd
+    )
 end
 
 return _ForgeUtilsLuaDatabase
