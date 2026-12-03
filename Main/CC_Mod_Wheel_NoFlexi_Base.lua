@@ -1,4 +1,3 @@
----@type forgeutils.prefabs.Prefab
 return {
     Components = {
         ViewFilter = {
