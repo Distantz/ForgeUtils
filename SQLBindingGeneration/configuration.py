@@ -43,11 +43,13 @@ generate_db_constants = {
     "TrackedRides": {
         "Classes": "SELECT DISTINCT Type FROM Class ORDER BY Type;",
         "BrowserTooltips": "SELECT DISTINCT Tooltip FROM BrowserTooltips ORDER BY Tooltip;",
-        "ElementParams": "SELECT Param FROM ElementParams UNION SELECT Param FROM ElementUsesRideParams ORDER BY Param;",
         "MetadataTags": "SELECT DISTINCT Tag FROM MetadataTags ORDER BY Tag;",
         "FlexiColourSemanticTags": "SELECT DISTINCT SemanticTag FROM DefaultFlexiColours ORDER BY SemanticTag;",
-        "ElementDisabledTexts": "SELECT DISTINCT DisabledText FROM ElementData ORDER BY DisabledText;",
+        "Elements": "SELECT DISTINCT Name FROM ElementData ORDER BY Name;",
         "ElementTypes": "SELECT DISTINCT Type FROM ElementTypes ORDER BY Type;",
+        "ElementParams": "SELECT Param FROM ElementParams UNION SELECT Param FROM ElementUsesRideParams ORDER BY Param;",
+        "ElementIcons": "SELECT DISTINCT Icon FROM ElementData ORDER BY Icon;",
+        "ElementDisabledTexts": "SELECT DISTINCT DisabledText FROM ElementData ORDER BY DisabledText;",
     },
     "TrackedRideCars": {
         "WhichCars": "SELECT DISTINCT ID FROM WhichCar ORDER BY ID;",
