@@ -58,6 +58,10 @@ function _ForgeUtilsLuaDatabase.Init()
     api.ui2.MapResources("ForgeUtilsUIHooks")
 end
 
+function _ForgeUtilsLuaDatabase.Shutdown()
+    api.ui2.UnmapResources("ForgeUtilsUIHooks")
+end
+
 function _ForgeUtilsLuaDatabase.RunCheckLocalModification(originalMethod, self)
     if _ForgeUtilsLuaDatabase.hasShownPopup then
         originalMethod(self)
